@@ -1,0 +1,20 @@
+[
+  {
+    "query": "example condition experimental therapy adult recruiting",
+    "candidates": [
+      {"id": "NCT01234567", "text": "A recruiting phase 2 study of example therapy in adults with example condition"},
+      {"id": "NCT07654321", "text": "A study of seasonal allergic rhinitis"},
+      {"id": "NCT01111111", "text": "An observational registry for adult oncology patients"}
+    ],
+    "relevant_ids": ["NCT01234567"]
+  },
+  {
+    "query": "lung cancer immunotherapy phase 3",
+    "candidates": [
+      {"id": "NCT02222222", "text": "Phase 3 immunotherapy study in participants with lung cancer"},
+      {"id": "NCT03333333", "text": "A phase 2 study of asthma inhalers"},
+      {"id": "NCT04444444", "text": "Lung cancer screening observational cohort"}
+    ],
+    "relevant_ids": ["NCT02222222", "NCT04444444"]
+  }
+]

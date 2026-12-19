@@ -1,0 +1,23 @@
+name: Container build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - "frontend/**"
+      - "infra/**"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image
+        run: docker build -t trialscope-api:ci backend
+      - name: Build web image
+        run: docker build -t trialscope-web:ci frontend

@@ -1,0 +1,44 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01234567",
+          "briefTitle": "A Study of Example Therapy in Adults",
+          "officialTitle": "A Randomized Study of Example Therapy in Adults with Example Condition"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "studyFirstSubmitDate": "2025-10-01",
+          "studyFirstPostDateStruct": {"date": "2025-10-10"},
+          "completionDateStruct": {"date": "2027-06"}
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": ["PHASE2"],
+          "enrollmentInfo": {"count": 120}
+        },
+        "conditionsModule": {"conditions": ["Example Condition"]},
+        "armsInterventionsModule": {
+          "interventions": [{"name": "Example Therapy", "type": "DRUG"}]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria: Adults aged 18 years and older.\nExclusion Criteria: Other conditions as specified by the investigator.",
+          "minimumAge": "18 Years",
+          "maximumAge": "75 Years",
+          "sex": "ALL"
+        },
+        "descriptionModule": {
+          "briefSummary": "This public example record is used for deterministic tests.",
+          "detailedDescription": "No real intervention is represented by this fixture."
+        },
+        "sponsorCollaboratorsModule": {"leadSponsor": {"name": "Example Research Institute"}},
+        "contactsLocationsModule": {
+          "locations": [{"facility": "Example Medical Center", "city": "Boston", "state": "Massachusetts", "country": "United States", "status": "RECRUITING"}]
+        }
+      }
+    }
+  ],
+  "totalCount": 1,
+  "nextPageToken": null
+}
